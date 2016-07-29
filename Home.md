@@ -1,1 +1,1 @@
-[[General directions|General directions]]
+[[General directions|General-direction]]
