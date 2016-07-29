@@ -1,9 +1,5 @@
-[[TOC]]
 
-
-## General direction
-
-- Try harder to make Python the executing shell.
+- Try to make Python the executing shell for qsub.
 - We could then specify MPI4PY logging, ping every 10 minutes  
 - Have stats on memory and CPU usage...
 - Maybe have multiple system commands per job... (in the case of short-lived jobs)
